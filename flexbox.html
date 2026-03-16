@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox</title>
+    <style>
+        .container{
+            border: 2px solid salmon;
+            display: flex;
+            /* justify-content: flex-start;
+            justify-content: flex-end; */
+            /* justify-content: center; */
+            /* justify-content: space-between; */
+            /* justify-content: space-evenly; */
+            /* justify-content: space-around; */
+            /* align-items: flex-start; */
+            /* align-items: flex-end; */
+            /* align-items: center; */
+            /* flex-direction: column; up to down */
+            /* flex-direction: column-reverse; down to up*/
+            /* flex-direction: row; left to right */
+            /* flex-direction: row-reverse; right to left */
+            height: 250px;
+            flex-wrap: wrap;  /*  niche dika jbe jaiga na thakla*/
+            /* flex-wrap: no-wrap; jaiga na thaklao same line a thakba */
+            /* flex-wrap: wrap-reverse; niche thakba jaiga na thakla upora left a jbe */
+        }
+        .box{
+            border: 2px dashed tomato;
+            width: 50px;
+            height: 50px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Flexbox Layout</h1>
+    <div class="container">
+        <!-- .box{Box-$}*3 -->
+         <div class="box">Box-1</div>
+         <div class="box">Box-2</div>
+         <div class="box">Box-3</div>
+         <div class="box">Box-4</div>
+         <div class="box">Box-4</div>
+         <div class="box">Box-4</div>
+         <div class="box">Box-5</div>
+         <div class="box">Box-6</div>
+    </div>
+</body>
+</html>

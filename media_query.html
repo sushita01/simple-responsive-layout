@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: repeat(3. 1fr);
+            gap: 10px;
+        }
+        .food{
+            border: 2px solid tomato;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        .food img{
+            width: 100%;
+        }
+        /* open server-> right click-> inspect-> toggle device toolbar */
+        /* bootstrap breakpoints */
+        /* smaller device */
+        @media screen and (max-width:576px){
+            /* max 576px or tar kom hte prba */
+            /* beshi hle kaj krba na */
+            .container{
+                grid-template-columns: repeat(1, 1fr);
+            }
+            .food{
+                background-color: aquamarine;
+            }
+        }
+        /* medium device */
+         @media screen and (min-width: 576px) and (max-width: 992px){
+            /* min 576px or tar beshi hte prba */
+            .container{
+                grid-template-columns: repeat(2, 1fr);
+            }
+         }
+    </style>
+</head>
+<body>
+    <!-- .container>.food*12>img[src="images/food.png"]+h3{Food Item - $}+p{Price: \$$00}+p>lorem20^btn{Buy Now} -->
+     <div class="container">
+        <div class="food">
+            <img src="images/food.png" alt="">
+            <h3>Food Item - 1</h3>
+            <p>Price: $100</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ut voluptatum illum sequi fuga eum, quas beatae quis cumque. Enim, ipsum.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="images/food.png" alt="">
+            <h3>Food Item - 2</h3>
+            <p>Price: $200</p>
+            <p>Dolor laudantium corrupti architecto. Facilis aliquid nostrum veritatis voluptates. Tempora ex atque aliquid dolor labore, quaerat earum aperiam? Similique, placeat!</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="images/food.png" alt="">
+            <h3>Food Item - 3</h3>
+            <p>Price: $300</p>
+            <p>Distinctio sint dolore velit similique in quos, accusantium omnis quas nisi facere et sed soluta vel impedit, ipsam, quasi iusto!</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="images/food.png" alt="">
+            <h3>Food Item - 4</h3>
+            <p>Price: $400</p>
+            <p>Qui autem fuga distinctio ea eos natus soluta officia a, aperiam numquam saepe, asperiores accusantium vel cupiditate laudantium mollitia sunt!</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="images/food.png" alt="">
+            <h3>Food Item - 5</h3>
+            <p>Price: $500</p>
+            <p>Cum reprehenderit iure amet commodi laboriosam cupiditate tempora, accusantium nihil libero ex dolores tempore sit adipisci expedita repellat. Atque, itaque.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="images/food.png" alt="">
+            <h3>Food Item - 6</h3>
+            <p>Price: $600</p>
+            <p>Temporibus saepe aut odit quis obcaecati voluptatem excepturi deleniti illum magni dolore. Voluptas quam eveniet quas atque eos odit quos.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="images/food.png" alt="">
+            <h3>Food Item - 7</h3>
+            <p>Price: $700</p>
+            <p>Consectetur dolorum blanditiis neque amet excepturi! Blanditiis nulla, consectetur distinctio eum accusamus praesentium deleniti, cumque iste nemo, eos accusantium ratione!</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="images/food.png" alt="">
+            <h3>Food Item - 8</h3>
+            <p>Price: $800</p>
+            <p>A, facilis facere? Expedita, dolorem magnam placeat maiores amet sint beatae voluptate quam, architecto cumque, rerum in suscipit ducimus esse?</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="images/food.png" alt="">
+            <h3>Food Item - 9</h3>
+            <p>Price: $900</p>
+            <p>Officia adipisci, et optio dolores quisquam nihil cum sunt similique aliquid distinctio, expedita animi tempore. Aliquid iste accusamus cupiditate ullam.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="images/food.png" alt="">
+            <h3>Food Item - 10</h3>
+            <p>Price: $1000</p>
+            <p>Cum beatae quidem qui blanditiis, iste adipisci deleniti quis, debitis, magni distinctio suscipit quod et exercitationem esse explicabo veniam illo!</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="images/food.png" alt="">
+            <h3>Food Item - 11</h3>
+            <p>Price: $1100</p>
+            <p>Voluptates magni reprehenderit accusantium quidem, aspernatur totam quas. Nostrum corrupti accusantium tempore ex! Accusantium totam enim harum odit asperiores officiis.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="images/food.png" alt="">
+            <h3>Food Item - 12</h3>
+            <p>Price: $1200</p>
+            <p>Dicta repellat, ullam consectetur quam maiores hic illo tenetur laborum cupiditate aliquam, saepe ut quisquam neque nam, nobis sapiente harum.</p>
+            <button>Buy Now</button>
+        </div>
+     </div>
+</body>
+</html>
